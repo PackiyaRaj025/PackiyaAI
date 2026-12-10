@@ -44,4 +44,7 @@ demo = gr.Interface(
     description="Let's learn with me easily for your study "
 )
 
-demo.launch(debug=True)
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=7860)
+)
